@@ -1,0 +1,170 @@
+$ python3 todo_list.py
+# Typed during this run: 9 (bad choice, rejected), 8 (load sample),
+# 2>2 (list active), 1 + duplicate title (rejected), 1 + new task
+# (Work, High), 3>6 (mark done, 50%), 5>python (search),
+# 6>6>y (delete it, back to 40%), 0 (exit)
+
+Welcome to the To-Do List!
+Add tasks, tick them off, and keep your day organised.
+
+  1. Add a task
+  2. List tasks (all / active / done)
+  3. Mark a task done / active
+  4. Edit a task title
+  5. Search tasks
+  6. Delete a task
+  7. Clear completed tasks
+  8. Load sample tasks (5 tasks, 40% done)
+  0. Exit
+Choose an option:   Please type a number from 0 to 8.
+
+  1. Add a task
+  2. List tasks (all / active / done)
+  3. Mark a task done / active
+  4. Edit a task title
+  5. Search tasks
+  6. Delete a task
+  7. Clear completed tasks
+  8. Load sample tasks (5 tasks, 40% done)
+  0. Exit
+Choose an option: 
+Loaded 5 sample task(s).
+
+Your tasks (newest first):
+    5. [x] Back up university files  (Other · Medium · 2026-12-11)
+    4. [ ] Buy a new notebook for lectures  (Personal · Low · 2026-12-12)
+    3. [x] Practise Python loops for 30 minutes  (Study · Medium · 2026-12-12)
+    2. [ ] Upload React To-Do App to GitHub  (Work · High · 2026-12-13)
+    1. [ ] Revise ADBMS joins and set operations  (Study · High · 2026-12-13)
+
+  Total 5 · Active 3 · Done 2 · 40% complete  [####------]
+
+  1. Add a task
+  2. List tasks (all / active / done)
+  3. Mark a task done / active
+  4. Edit a task title
+  5. Search tasks
+  6. Delete a task
+  7. Clear completed tasks
+  8. Load sample tasks (5 tasks, 40% done)
+  0. Exit
+Choose an option: 
+Show:
+  1. All tasks
+  2. Active only
+  3. Done only
+Choose a view: 
+Active tasks (newest first):
+    4. [ ] Buy a new notebook for lectures  (Personal · Low · 2026-12-12)
+    2. [ ] Upload React To-Do App to GitHub  (Work · High · 2026-12-13)
+    1. [ ] Revise ADBMS joins and set operations  (Study · High · 2026-12-13)
+
+  Total 5 · Active 3 · Done 2 · 40% complete  [####------]
+
+  1. Add a task
+  2. List tasks (all / active / done)
+  3. Mark a task done / active
+  4. Edit a task title
+  5. Search tasks
+  6. Delete a task
+  7. Clear completed tasks
+  8. Load sample tasks (5 tasks, 40% done)
+  0. Exit
+Choose an option: 
+Task title:   That task is already on your active list.
+
+  1. Add a task
+  2. List tasks (all / active / done)
+  3. Mark a task done / active
+  4. Edit a task title
+  5. Search tasks
+  6. Delete a task
+  7. Clear completed tasks
+  8. Load sample tasks (5 tasks, 40% done)
+  0. Exit
+Choose an option: 
+Task title: Category:
+  1. Study
+  2. Work
+  3. Personal
+  4. Other
+Choose a category: Priority:
+  1. High
+  2. Medium
+  3. Low
+Choose a priority: 
+Added: 6. [ ] Prepare WebVerse stall and QR card  (Work · High · 2026-12-14)
+
+  Total 6 · Active 4 · Done 2 · 33% complete  [###-------]
+
+  1. Add a task
+  2. List tasks (all / active / done)
+  3. Mark a task done / active
+  4. Edit a task title
+  5. Search tasks
+  6. Delete a task
+  7. Clear completed tasks
+  8. Load sample tasks (5 tasks, 40% done)
+  0. Exit
+Choose an option: 
+Your tasks (newest first):
+    6. [ ] Prepare WebVerse stall and QR card  (Work · High · 2026-12-14)
+    5. [x] Back up university files  (Other · Medium · 2026-12-11)
+    4. [ ] Buy a new notebook for lectures  (Personal · Low · 2026-12-12)
+    3. [x] Practise Python loops for 30 minutes  (Study · Medium · 2026-12-12)
+    2. [ ] Upload React To-Do App to GitHub  (Work · High · 2026-12-13)
+    1. [ ] Revise ADBMS joins and set operations  (Study · High · 2026-12-13)
+
+Task number to mark done / active (0 to cancel): 
+Marked done: Prepare WebVerse stall and QR card
+
+  Total 6 · Active 3 · Done 3 · 50% complete  [#####-----]
+
+  1. Add a task
+  2. List tasks (all / active / done)
+  3. Mark a task done / active
+  4. Edit a task title
+  5. Search tasks
+  6. Delete a task
+  7. Clear completed tasks
+  8. Load sample tasks (5 tasks, 40% done)
+  0. Exit
+Choose an option: 
+Search title, category or priority: 
+Matches for 'python':
+    3. [x] Practise Python loops for 30 minutes  (Study · Medium · 2026-12-12)
+
+  1. Add a task
+  2. List tasks (all / active / done)
+  3. Mark a task done / active
+  4. Edit a task title
+  5. Search tasks
+  6. Delete a task
+  7. Clear completed tasks
+  8. Load sample tasks (5 tasks, 40% done)
+  0. Exit
+Choose an option: 
+Your tasks (newest first):
+    6. [x] Prepare WebVerse stall and QR card  (Work · High · 2026-12-14)
+    5. [x] Back up university files  (Other · Medium · 2026-12-11)
+    4. [ ] Buy a new notebook for lectures  (Personal · Low · 2026-12-12)
+    3. [x] Practise Python loops for 30 minutes  (Study · Medium · 2026-12-12)
+    2. [ ] Upload React To-Do App to GitHub  (Work · High · 2026-12-13)
+    1. [ ] Revise ADBMS joins and set operations  (Study · High · 2026-12-13)
+
+Task number to delete (0 to cancel): Delete 'Prepare WebVerse stall and QR card'? (y/n): 
+Deleted: Prepare WebVerse stall and QR card
+
+  Total 5 · Active 3 · Done 2 · 40% complete  [####------]
+
+  1. Add a task
+  2. List tasks (all / active / done)
+  3. Mark a task done / active
+  4. Edit a task title
+  5. Search tasks
+  6. Delete a task
+  7. Clear completed tasks
+  8. Load sample tasks (5 tasks, 40% done)
+  0. Exit
+Choose an option: 
+Goodbye! Your tasks are saved in tasks.json.
